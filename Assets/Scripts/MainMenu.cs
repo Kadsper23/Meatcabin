@@ -9,7 +9,8 @@ public class MainMenu : MonoBehaviour
     void Start()
     {
         // Show cursor and unlock it when entering the main menu
-        SetCursorVisibility(true);
+        Cursor.visible = true;
+        Cursor.lockState = CursorLockMode.None;
     }
 
     public void PlayGame()

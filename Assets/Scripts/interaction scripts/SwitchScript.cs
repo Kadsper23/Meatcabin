@@ -13,10 +13,10 @@ public class SwitchScript : MonoBehaviour, IInteractable
     {
         if (isOn)
         {
-            return "Turn Off";
+            return "Turn On";
         } else
         {
-            return "Turn On";
+            return "Turn Off";
         }
     }
 
@@ -24,14 +24,14 @@ public class SwitchScript : MonoBehaviour, IInteractable
     {
         if (isOn)
         {
-            Light.intensity = 0.1f;
+            Light.enabled = true;
 
             isOn = false;
 
         }
         else
         {
-            Light.intensity = 1;
+            Light.enabled = false;
 
             isOn = true;
         }
